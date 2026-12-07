@@ -1,3 +1,5 @@
+https://github.com/user-attachments/assets/f9e873e7-5841-41d3-916a-b9b093e0b795
+
 <p align="center">
   <img src="docs/banner.png" alt="Copycat Banner" width="460">
 </p>
