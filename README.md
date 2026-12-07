@@ -1,4 +1,4 @@
-<p align="center"> <img src="docs/banner.gif" alt="Copycat Banner" width="460"> </p>
+<p align="center"> <img src="docs/banner.gif" alt="Copycat Banner" width="340"> </p>
 
 <p align="center">
   <b>A lightweight, visual node-based programming and prototyping environment written in C++20 and SDL2.</b><br>
