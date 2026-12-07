@@ -1,5 +1,3 @@
-https://github.com/user-attachments/assets/f9e873e7-5841-41d3-916a-b9b093e0b795
-
 <p align="center">
   <img src="docs/banner.png" alt="Copycat Banner" width="460">
 </p>
@@ -18,7 +16,12 @@ https://github.com/user-attachments/assets/f9e873e7-5841-41d3-916a-b9b093e0b795
 * **Custom Expressions**: Write inline mathematical formulas using the `Custom Expr` node.
 * **Save & Load**: Serialize and restore workspace graphs using custom `.ccat` project files.
 * **Minimalist UI**: Built from scratch with minimal third-party dependencies for fast startup and low resource usage.
-## Preview <p align="center"> <img src="docs/preview.png" alt="Copycat Workspace" width="800"> </p>
+
+## Preview
+
+https://github.com/user-attachments/assets/f9e873e7-5841-41d3-916a-b9b093e0b795
+
+<p align="center"> <img src="docs/preview.png" alt="Copycat Workspace" width="800"> </p>
 
 ## Build Instructions
 
