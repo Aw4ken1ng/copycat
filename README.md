@@ -37,7 +37,7 @@ sudo pacman -S cmake gcc sdl2 sdl2_ttf
 
 ### Compiling
 ```bash
-git clone https://github.com
+git clone https://github.com/Aw4ken1ng/copycat
 cd copycat
 mkdir build && cd build
 cmake ..
