@@ -1,0 +1,21 @@
+# Папки сборки
+build/
+cmake-build-*/
+out/
+
+# Исполняемые файлы и бинарники
+*.exe
+*.out
+*.app
+copycat
+
+# Настройки IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.qtcreator/
+
+# Системные файлы
+.DS_Store
+Thumbs.db
