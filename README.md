@@ -1,10 +1,17 @@
-# Copycat
+<p align="center">
+  <img src="docs/banner.png" alt="Copycat Banner" width="460">
+</p>
 
-A lightweight, visual node-based programming and prototyping environment written in **C++20** and **SDL2**. Designed with a minimalist aesthetic inspired by Nothing OS.
+<p align="center">
+  <b>A lightweight, visual node-based programming and prototyping environment written in C++20 and SDL2.</b><br>
+  Designed with a minimalist aesthetic inspired by Nothing OS.
+</p>
+
+---
 
 ## Features
 
-* **Visual Node Graph**: Create logic flows, math operations, and custom expressions visually with grid snapping and resizable nodes.
+* **Visual Node Graph**: Build logic flows, math operations, audio/visual graphs, and custom expressions visually with grid snapping and resizable nodes.
 * **C++ Code Generation**: Export graphs directly into clean, ready-to-use `.cpp` source files or standalone, zero-dependency `.hpp` headers.
 * **Custom Expressions**: Write inline mathematical formulas using the `Custom Expr` node.
 * **Save & Load**: Serialize and restore workspace graphs using custom `.ccat` project files.
@@ -30,6 +37,13 @@ mkdir build && cd build
 cmake ..
 cmake --build .
 ```
+
+## Controls
+
+* **Right Click**: Open the categorized context menu to add nodes.
+* **Left Click & Drag**: Move nodes, pan the canvas, or connect pins.
+* **Scroll Wheel**: Zoom in and out.
+* **Delete / Backspace**: Remove selected nodes or connections.
 
 ## License
 
